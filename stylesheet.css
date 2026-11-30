@@ -276,7 +276,8 @@ h2 {
 }
 
 .one img,
-.paper-media > img {
+.paper-media > img,
+.paper-media > a > img {
   width: 100%;
   height: auto;
   display: block;
